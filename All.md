@@ -22,3 +22,12 @@ Total Bagian : 4 (Home, dashboard peserta, halaman ujian online, halaman admin)
 * Isian form Login : 
   1. Nama Tim
   2. Password
+
+2. Dashboard Peserta
+
+3. Halaman ujian online
+* Model kayak shareits, per halaman ada 10 soal. Sementara di bagian kiri ada navigation untuk menuju ke halaman lain
+* Ada countdown nya
+
+4. Halaman Admin
+* Bisa lihat data peserta berdasarkan kota. Misal ingin lihat peserta surabaya tok, malang tok, dll
